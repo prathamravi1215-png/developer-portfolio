@@ -6,16 +6,16 @@
 
 ## HackerRank
 
-- Profile URL : https://www.hackerrank.com/profile/[your-username]
+- Profile URL : https://www.hackerrank.com/profile/@prathamravi1215
 - Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
 - Skill test taken : Python (Basic)
 - Certificate : Pending
 
 ## LeetCode
 
-- Profile URL : https://leetcode.com/u/[your-username]
+- Profile URL : https://leetcode.com/u/PrathamRavi
 - Easy attempted : 2 (Two Sum, Palindrome Number)
-- Easy solved : [update after attempting]
+- Easy solved : 2
 - Medium attempted : 0
 
 ## freeCodeCamp

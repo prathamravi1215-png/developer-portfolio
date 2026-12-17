@@ -11,13 +11,13 @@
 | Web Dev | 1 |
 
 **Chosen specialisation:** Track B - Data Science and AI / ML
-**Mentor I plan to approach:** <Prof. ka naam ya senior ka naam>
-**Project I'm excited about:** <apna idea, jaise Cricket Stats Analyser ya Expense Tracker with ML predictions>
+**Mentor I plan to approach:** Prof. Ankit Srivastava
+**Project I'm excited about:** Expense Tracker for tracking monthly expenses (later with ML-based spending predictions)
 
 ---
 
 ## Semester 1: Foundations (Current)
-- **University subjects:** <apni syllabus se subjects likho>
+- **University subjects:** CS Fundamentals, Python Programming, CSE103 Lab
 - **Core skills:** Python basics, Linux terminal, Git/GitHub, binary number systems
 - **Projects:** CSE103 Lab Portfolio, GitHub profile README
 - **Certification:** HackerRank Python (Basic)
@@ -30,7 +30,7 @@
 - **Month 3:** HackerRank Python Basic certificate and 25 LeetCode Easy
 
 ## Semester 2: Core Computer Science
-- **University subjects:** <syllabus se>
+- **University subjects:** Data Structures, Object-Oriented Programming (tentative, as per university scheme)
 - **Core skills:** Data Structures (arrays, linked lists, stacks, queues, trees), Python OOP
 - **Languages:** Python OOP, C++ basics
 - **Project:** DSA Implementation Repository (5 data structures with README)
@@ -38,14 +38,14 @@
 - **Platforms:** LeetCode Easy (50), GeeksForGeeks DSA
 
 ## Semester 3: Intermediate
-- **University subjects:** <syllabus se>
+- **University subjects:** Database Management Systems, Web Development, Operating Systems (tentative, as per university scheme)
 - **Core skills:** Databases (MySQL, SQL joins), HTML + CSS + JavaScript
 - **Theory:** DBMS, Computer Networks, Operating Systems
 - **Project:** Student Record Management System (Python + MySQL)
 - **Certification:** Google IT Support (Coursera, audit)
 
 ## Semester 4: Intermediate-Advanced
-- **University subjects:** <syllabus se>
+- **University subjects:** Computer Networks, Design and Analysis of Algorithms, Software Engineering (tentative, as per university scheme)
 - **Core skills:** Flask, REST API development
 - **Theory:** Design and Analysis of Algorithms, Software Engineering
 - **Project:** Full-stack mini project (Task Manager: Flask + SQLite + HTML/CSS)
@@ -53,5 +53,27 @@
 - **Action:** Start applying for internships
 
 ## Semester 5: Specialisation - Track B (Data Science and AI/ML)
-- **University subjects:** <syllabus se>
-- **Skills:** NumPy,
+- **University subjects:** Artificial Intelligence, Machine Learning, Data Mining (tentative, as per university scheme)
+- **Skills:** NumPy, Pandas, Scikit-learn, Kaggle competitions, Jupyter Notebook
+- **Projects:** 2 specialisation projects with live demo and documentation
+- **Internship:** 2-month summer internship
+- **Certification:** TensorFlow Developer Certificate
+
+## Semester 6: Industry Ready
+- **Capstone:** Team project (3-4 members) with a mentor
+- **Resume:** 2 pages, 3+ projects, 1 internship, key certifications
+- **Portfolio:** 5+ pinned GitHub repos, LinkedIn 300+ connections
+- **DSA:** LeetCode 100+ (Easy + Medium), mock interviews
+- **Goal:** Placement offer or confirmed off-campus opportunity
+
+---
+
+## Key Milestones
+- **End of Sem 1:** GitHub profile live, HackerRank Python Basic cert, 1 lab repo
+- **End of Sem 2:** 50 LeetCode Easy, 1 DSA project, Python OOP confident
+- **End of Sem 3:** Web presence, SQL cert, 1 database project
+- **End of Sem 4:** Internship application sent, AWS cert, 1 full-stack project
+- **End of Sem 5:** Internship done, 2 specialisation projects, portfolio polished
+- **End of Sem 6:** Placement secured or strong offers in hand
+
+This roadmap will be updated as I learn new technologies.

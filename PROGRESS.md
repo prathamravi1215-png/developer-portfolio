@@ -1,28 +1,45 @@
-# My Coding Progress Tracker
+# Coding Platform Progress Tracker
 
-## Programming Skills
-- [x] Python Basics
-- [ ] Data Structures and Algorithms
-- [ ] Object-Oriented Programming
-- [ ] Web Development
-
-## Development Tools
-- [x] Linux Basics
-- [x] Git Basics
-- [x] GitHub Repository Management
-- [ ] Advanced Git Workflows
-
-## Projects
-- [x] CSE103 Lab Projects
-- [x] Developer Portfolio
-- [ ] Python Mini Project
-- [ ] Web Development Project
-
-## Future Goals
-- Practice coding regularly
-- Build more projects
-- Improve problem-solving skills
-- Prepare for internships
+# Updated: 17 December 2026
 
 ---
-Last updated: November 2026
+
+## HackerRank
+
+- Profile URL : https://www.hackerrank.com/profile/[your-username]
+- Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
+- Skill test taken : Python (Basic)
+- Certificate : Pending
+
+## LeetCode
+
+- Profile URL : https://leetcode.com/u/[your-username]
+- Easy attempted : 2 (Two Sum, Palindrome Number)
+- Easy solved : [update after attempting]
+- Medium attempted : 0
+
+## freeCodeCamp
+
+- Profile URL : https://www.freecodecamp.org/fcc-43c7ba44-80cc-4ee8-b57f-ba3e3d094bde
+- Current track : Responsive Web Design
+- Steps completed : 54 / approx. 300 hours for full certification
+
+---
+
+## Weekly Goals (update every Monday)
+
+Week of 14 December 2026:
+
+[ ] 3 HackerRank Python problems
+[ ] 1 LeetCode Easy problem
+[ ] 10 freeCodeCamp steps
+
+---
+
+## Monthly Milestones
+
+Month 1 : Complete 10 HackerRank problems, attempt Python Basic test
+
+Month 2 : Solve 10 LeetCode Easy problems, complete HTML LAB on freeCodeCamp
+
+Month 3 : Earn HackerRank Python Basic certificate, reach 25 LeetCode Easy problems

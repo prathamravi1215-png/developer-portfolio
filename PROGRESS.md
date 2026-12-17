@@ -9,7 +9,7 @@
 - Profile URL : https://www.hackerrank.com/profile/@prathamravi1215
 - Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
 - Skill test taken : Python (Basic)
-- Certificate : Pending
+- Certificate : Earned | https://www.hackerrank.com/certificates/5da02003a4d3
 
 ## LeetCode
 

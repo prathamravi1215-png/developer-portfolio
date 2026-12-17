@@ -1,45 +1,23 @@
 # Coding Platform Progress Tracker
 
-# Updated: 17 December 2026
+Last updated: December 2026
 
----
+| Platform | Profile | Current Status |
+|---|---|---|
+| HackerRank | [prathamravi1215](https://www.hackerrank.com/profile/prathamravi1215) | Python (Basic) certificate earned |
+| LeetCode | [PrathamRavi](https://leetcode.com/u/PrathamRavi/) | 2 Easy problems solved |
+| freeCodeCamp | [My profile](https://www.freecodecamp.org/fcc-43c7ba44-80cc-4ee8-b57f-ba3e3d094bde) | Responsive Web Design in progress |
 
-## HackerRank
+## Certificates
 
-- Profile URL : https://www.hackerrank.com/profile/@prathamravi1215
-- Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
-- Skill test taken : Python (Basic)
-- Certificate : Earned | https://www.hackerrank.com/certificates/5da02003a4d3
+- HackerRank Python (Basic): [Verify certificate](https://www.hackerrank.com/certificates/5da02003a4d3)
 
-## LeetCode
+## Current Goals
 
-- Profile URL : https://leetcode.com/u/PrathamRavi
-- Easy attempted : 2 (Two Sum, Palindrome Number)
-- Easy solved : 2
-- Medium attempted : 0
+- Solve more Easy problems on LeetCode and build a consistent practice habit
+- Continue Python practice on HackerRank
+- Complete the freeCodeCamp Responsive Web Design certification
 
-## freeCodeCamp
+## Notes
 
-- Profile URL : https://www.freecodecamp.org/fcc-43c7ba44-80cc-4ee8-b57f-ba3e3d094bde
-- Current track : Responsive Web Design
-- Steps completed : 54 / approx. 300 hours for full certification
-
----
-
-## Weekly Goals (update every Monday)
-
-Week of 14 December 2026:
-
-[ ] 3 HackerRank Python problems
-[ ] 1 LeetCode Easy problem
-[ ] 10 freeCodeCamp steps
-
----
-
-## Monthly Milestones
-
-Month 1 : Complete 10 HackerRank problems, attempt Python Basic test
-
-Month 2 : Solve 10 LeetCode Easy problems, complete HTML LAB on freeCodeCamp
-
-Month 3 : Earn HackerRank Python Basic certificate, reach 25 LeetCode Easy problems
+Progress is updated regularly as I complete new problems and courses.

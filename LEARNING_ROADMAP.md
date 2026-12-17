@@ -30,7 +30,7 @@
 - **Month 3:** HackerRank Python Basic certificate and 25 LeetCode Easy
 
 ## Semester 2: Core Computer Science
-- **University subjects:** Data Structures, Object-Oriented Programming (tentative, as per university scheme)
+- **University subjects:** Data Structures, Object-Oriented Programming
 - **Core skills:** Data Structures (arrays, linked lists, stacks, queues, trees), Python OOP
 - **Languages:** Python OOP, C++ basics
 - **Project:** DSA Implementation Repository (5 data structures with README)
@@ -38,7 +38,7 @@
 - **Platforms:** LeetCode Easy (50), GeeksForGeeks DSA
 
 ## Semester 3: Intermediate
-- **University subjects:** Database Management Systems, Web Development, Operating Systems (tentative, as per university scheme)
+- **University subjects:** Database Management Systems, Web Development, Operating Systems
 - **Core skills:** Databases (MySQL, SQL joins, indexes), HTML + CSS + JavaScript
 - **Theory:** DBMS, Computer Networks, Operating Systems
 - **Project:** Student Record Management System (Python + MySQL)
@@ -46,7 +46,7 @@
 - **Platforms:** HackerRank SQL track, freeCodeCamp Responsive Web Design cert
 
 ## Semester 4: Intermediate-Advanced
-- **University subjects:** Computer Networks, Design and Analysis of Algorithms, Software Engineering (tentative, as per university scheme)
+- **University subjects:** Computer Networks, Design and Analysis of Algorithms, Software Engineering
 - **Core skills:** Flask, REST API development
 - **Theory:** Design and Analysis of Algorithms, Software Engineering
 - **Project:** Full-stack mini project (Task Manager: Flask + SQLite + HTML/CSS)
@@ -55,7 +55,7 @@
 - **Action:** Start applying for internships
 
 ## Semester 5: Specialisation - Track B (Data Science and AI/ML)
-- **University subjects:** Artificial Intelligence, Machine Learning, Data Mining (tentative, as per university scheme)
+- **University subjects:** Artificial Intelligence, Machine Learning, Data Mining
 - **Skills:** NumPy, Pandas, Scikit-learn, Kaggle competitions, Jupyter Notebook
 - **Projects:** 2 specialisation projects with live demo and documentation
 - **Internship:** 2-month summer internship

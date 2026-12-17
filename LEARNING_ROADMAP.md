@@ -21,7 +21,7 @@
 - **Core skills:** Python basics, Linux terminal, Git/GitHub, binary number systems
 - **Projects:** CSE103 Lab Portfolio, GitHub profile README
 - **Certification:** HackerRank Python (Basic)
-- **Platforms:** HackerRank, LeetCode, freeCodeCamp intro labs
+- **Platforms:** HackerRank (30+ problems), LeetCode, freeCodeCamp intro labs
 - **Weekly habit:** 2-3 hours self-study beyond lab hours
 
 ### Monthly Targets (This Semester)
@@ -39,10 +39,11 @@
 
 ## Semester 3: Intermediate
 - **University subjects:** Database Management Systems, Web Development, Operating Systems (tentative, as per university scheme)
-- **Core skills:** Databases (MySQL, SQL joins), HTML + CSS + JavaScript
+- **Core skills:** Databases (MySQL, SQL joins, indexes), HTML + CSS + JavaScript
 - **Theory:** DBMS, Computer Networks, Operating Systems
 - **Project:** Student Record Management System (Python + MySQL)
 - **Certification:** Google IT Support (Coursera, audit)
+- **Platforms:** HackerRank SQL track, freeCodeCamp Responsive Web Design cert
 
 ## Semester 4: Intermediate-Advanced
 - **University subjects:** Computer Networks, Design and Analysis of Algorithms, Software Engineering (tentative, as per university scheme)
@@ -50,6 +51,7 @@
 - **Theory:** Design and Analysis of Algorithms, Software Engineering
 - **Project:** Full-stack mini project (Task Manager: Flask + SQLite + HTML/CSS)
 - **Certification:** AWS Cloud Practitioner Essentials
+- **Platforms:** LeetCode Medium (30 problems), HackerRank Problem Solving
 - **Action:** Start applying for internships
 
 ## Semester 5: Specialisation - Track B (Data Science and AI/ML)
@@ -57,13 +59,14 @@
 - **Skills:** NumPy, Pandas, Scikit-learn, Kaggle competitions, Jupyter Notebook
 - **Projects:** 2 specialisation projects with live demo and documentation
 - **Internship:** 2-month summer internship
-- **Certification:** TensorFlow Developer Certificate
+- **Certification:** TensorFlow Developer Certificate (exam discontinued in 2024, will pick a current ML certification)
 
 ## Semester 6: Industry Ready
 - **Capstone:** Team project (3-4 members) with a mentor
 - **Resume:** 2 pages, 3+ projects, 1 internship, key certifications
 - **Portfolio:** 5+ pinned GitHub repos, LinkedIn 300+ connections
 - **DSA:** LeetCode 100+ (Easy + Medium), mock interviews
+- **Placement:** Campus drives, target Data Science and AI/ML companies
 - **Goal:** Placement offer or confirmed off-campus opportunity
 
 ---
